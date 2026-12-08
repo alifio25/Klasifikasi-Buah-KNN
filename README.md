@@ -9,3 +9,5 @@
 5.Klasifikasi: KNN dengan metric="euclidean", nilai k dipilih lewat cross-validation.
 
 6.Evaluasi: akurasi, classification report, dan confusion matrix yang disimpan sebagai confusion_matrix.png.
+
+Source Data set: https://github.com/fruits-360/fruits-360-100x100
