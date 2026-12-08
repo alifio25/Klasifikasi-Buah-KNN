@@ -1,3 +1,4 @@
+# Metodologi dan Alur Kerja Klasifikasi
 1.Dataset: Fruits-360 dengan 10 kelas buah. Jurnal juga memakai 10 jenis buah dari Kaggle dengan latar putih.
 
 2.Pre-processing: resize, grayscale, median filter (noise reduction), lalu binarisasi Otsu untuk memisahkan objek dari latar.
